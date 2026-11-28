@@ -31,8 +31,7 @@ export function App() {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     const k = e.key;
     if (k === "Enter" || k === "=") {
-      // On a focused button, Enter is that button's own click.
-      if (k === "Enter" && e.target instanceof HTMLButtonElement) return;
+      // Enter always means "equals", even if a clicked button kept focus.
       e.preventDefault();
       setState((s) => pressEquals(s));
     } else if (/^[0-9]$/.test(k)) {

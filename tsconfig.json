@@ -13,7 +13,10 @@
     "noEmit": true,
     "skipLibCheck": true,
     "paths": {
-      "playwright-core": ["./node_modules/playwright/node_modules/playwright-core"]
+      "playwright-core": [
+        "./node_modules/playwright/node_modules/playwright-core",
+        "./node_modules/playwright-core"
+      ]
     },
     "isolatedModules": true,
     "verbatimModuleSyntax": true,
